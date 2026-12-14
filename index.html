@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shopper: discover our latest headphones, earbuds and watches.">
+    <title>Shopper | Discover Our Latest Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    
+    <aside class="cookie" data-js="cookie" data-cookie aria-label="Cookie notice">
+      <p class="cookie__text">We use cookies to make Shopper work better for you.</p>
+      <button class="cookie__button" type="button" data-cookie-accept>Accept</button>
+    </aside>
+
+    
+    <header class="header" data-js="menu">
+      <div class="header__top container">
+        <a class="logo" href="#top" aria-label="Shopper, back to top"><span class="logo__accent">Shop</span>per</a>
+
+        <div class="header__tools">
+          <form class="search" role="search" action="#">
+            <label class="visually-hidden" for="search-input">Search items</label>
+            <input class="search__input" id="search-input" type="search" name="q" placeholder="Search Items">
+            <button class="search__button" type="submit" aria-label="Search">
+              <img src="images/icon-search.svg" alt="" width="21" height="21">
+            </button>
+          </form>
+
+          <button class="pill pill--outline" type="button">
+            <img src="images/icon-cart.svg" alt="" width="24" height="24">
+            <span class="pill__text">0 Items Added</span>
+          </button>
+
+          <button class="pill pill--filled" type="button" data-modal-open aria-haspopup="dialog">
+            <img src="images/icon-profile.svg" alt="" width="24" height="24">
+            <span class="pill__text">Login or Sign Up</span>
+          </button>
+        </div>
+
+        <button class="menu-button" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <span class="menu-button__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav class="nav" id="main-nav" data-menu aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#launches">Features</a></li>
+          <li><a class="nav__link" href="#sellers">Products</a></li>
+          <li><a class="nav__link" href="#">Blog</a></li>
+          <li><a class="nav__link" href="#footer">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner container">
+          <div class="hero__content">
+            <h1 class="hero__title" id="hero-title">Discover Our Latest Products</h1>
+            <p class="hero__text">Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product</p>
+            <a class="button button--buy" href="#sellers">Buy Now</a>
+
+            <div class="hero__bottom">
+              <div class="reviews">
+                <div class="avatars">
+                  <img class="avatars__item" src="images/hero-avatar-1.png" alt="" width="60" height="60">
+                  <img class="avatars__item" src="images/hero-avatar-2.png" alt="" width="61" height="60">
+                  <img class="avatars__item" src="images/hero-avatar-3.png" alt="" width="61" height="60">
+                  <img class="avatars__item" src="images/hero-avatar-4.png" alt="" width="60" height="60">
+                </div>
+                <p class="reviews__text">15k Well<br>Reviews</p>
+              </div>
+
+              <button class="play-button" type="button">
+                <span class="play-button__media">
+                  <img class="play-button__ring" src="images/hero-play-ring.svg" alt="" width="115" height="115">
+                  <img class="play-button__thumb" src="images/hero-play-thumb.png" alt="" width="69" height="69">
+                </span>
+                <span class="play-button__label">Play Video</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__capsule"></div>
+
+            <svg class="hero__arc" viewBox="0 0 520 620" role="img" aria-label="Red Beats Ml9c2zm/a">
+              <defs>
+                <path id="hero-arc-path" d="M 84.1 258.8 A 156 156 0 0 1 387.4 186" fill="none"></path>
+              </defs>
+              <text class="hero__arc-text">
+                <textPath href="#hero-arc-path" startOffset="50%" text-anchor="middle">Red Beats Ml9c2zm/a</textPath>
+              </text>
+            </svg>
+
+            <img class="hero__product" src="images/hero-product.png" alt="Red Beats headphones" width="280" height="299">
+            <p class="hero__price">$50</p>
+
+            <div class="hero__dots" aria-hidden="true">
+              <span class="hero__dot hero__dot--active"></span>
+              <span class="hero__dot"></span>
+              <span class="hero__dot"></span>
+            </div>
+
+            <img class="hero__star hero__star--top" src="images/hero-star.svg" alt="" width="53" height="53">
+            <img class="hero__star hero__star--bottom" src="images/hero-star.svg" alt="" width="53" height="53">
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="launches" id="launches" data-js="slider" aria-labelledby="launches-title">
+        <div class="container">
+          <h2 class="section-title section-title--light launches__title" id="launches-title">New Launches</h2>
+
+          <div class="slider">
+            <article class="slide is-active" data-slide>
+              <div class="slide__images">
+                <img class="slide__image" src="images/launch-1-photo-a.png" alt="Airdrop 500 Anc earbuds, view 1" width="238" height="417">
+                <img class="slide__image" src="images/launch-1-photo-b.png" alt="Airdrop 500 Anc earbuds, view 2" width="238" height="418">
+              </div>
+              <div class="slide__content">
+                <h3 class="slide__title">Airdrop 500 Anc</h3>
+                <p class="slide__text">Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product ... Read More</p>
+                <p class="slide__price">Price : <strong>$45.99</strong></p>
+                <img class="slide__rating" src="images/launch-rating.svg" alt="Rated 5 out of 5" width="196" height="43">
+                <div class="slide__actions">
+                  <button class="button button--wide" type="button">Add to cart</button>
+                  <a class="link-light" href="#sellers">Explore More</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="slide" data-slide>
+              <div class="slide__images">
+                <img class="slide__image" src="images/launch-1-photo-a.png" alt="Bass Buds 200 earbuds, view 1" width="238" height="417">
+                <img class="slide__image" src="images/launch-1-photo-b.png" alt="Bass Buds 200 earbuds, view 2" width="238" height="418">
+              </div>
+              <div class="slide__content">
+                <h3 class="slide__title">Bass Buds 200</h3>
+                <p class="slide__text">Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product ... Read More</p>
+                <p class="slide__price">Price : <strong>$39.99</strong></p>
+                <img class="slide__rating" src="images/launch-rating.svg" alt="Rated 5 out of 5" width="196" height="43">
+                <div class="slide__actions">
+                  <button class="button button--wide" type="button">Add to cart</button>
+                  <a class="link-light" href="#sellers">Explore More</a>
+                </div>
+              </div>
+            </article>
+
+            <p class="visually-hidden" data-slider-status aria-live="polite">Product 1 of 2</p>
+
+            <div class="slider__controls">
+              <button class="slider-arrow slider-arrow--prev" type="button" data-slider-prev aria-label="Previous product">
+                <img src="images/slider-arrow.svg" alt="" width="48" height="48">
+              </button>
+              <button class="slider-arrow slider-arrow--next" type="button" data-slider-next aria-label="Next product">
+                <img src="images/slider-arrow.svg" alt="" width="48" height="48">
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section sellers" id="sellers" data-js="tabs" aria-labelledby="sellers-title">
+        <div class="container">
+          <h2 class="section-title" id="sellers-title">Top Sellers</h2>
+
+          <div class="tabs" role="tablist" aria-label="Product categories">
+            <button class="tab-button is-active" type="button" role="tab" id="tab-picks" aria-selected="true" aria-controls="panel-picks" data-tab="picks">Top Picks</button>
+            <button class="tab-button" type="button" role="tab" id="tab-watches" aria-selected="false" aria-controls="panel-watches" data-tab="watches">Watches</button>
+          </div>
+
+          <div class="sellers__stage">
+            <div class="tab-panel" role="tabpanel" id="panel-picks" aria-labelledby="tab-picks" data-panel="picks">
+              <div class="product-grid">
+                <article class="product-card">
+                  <div class="product-card__box product-card__box--mint">
+                    <span class="badge">Save 60%</span>
+                    <div class="product-card__media">
+                      <img class="product-card__img product-card__img--s" src="images/seller-1.png" alt="Boat Rockerz 333 headphones" width="196" height="196">
+                    </div>
+                    <div class="product-card__info">
+                      <h3 class="product-card__title">Boat Rockerz 333</h3>
+                      <div class="rating">
+                        <span class="rating__stars" role="img" aria-label="Rated 5 out of 5">
+                          <img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17">
+                        </span>
+                        <span class="rating__count">75 Reviews</span>
+                      </div>
+                      <p class="product-card__price">$20</p>
+                    </div>
+                  </div>
+                  <button class="button button--block" type="button">Add to cart</button>
+                </article>
+
+                <article class="product-card">
+                  <div class="product-card__box product-card__box--sky">
+                    <div class="product-card__media">
+                      <img class="product-card__img product-card__img--m" src="images/seller-2.png" alt="Boat kerz 234 headphones" width="241" height="241">
+                    </div>
+                    <div class="product-card__info">
+                      <h3 class="product-card__title">Boat kerz 234</h3>
+                      <div class="rating">
+                        <span class="rating__stars" role="img" aria-label="Rated 5 out of 5">
+                          <img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17">
+                        </span>
+                        <span class="rating__count">75 Reviews</span>
+                      </div>
+                      <p class="product-card__price">$40</p>
+                    </div>
+                  </div>
+                  <button class="button button--block" type="button">Add to cart</button>
+                </article>
+
+                <article class="product-card">
+                  <div class="product-card__box product-card__box--lilac">
+                    <span class="badge">Save 40%</span>
+                    <div class="product-card__media">
+                      <img class="product-card__img product-card__img--l" src="images/seller-3.png" alt="Boat Rockerz 323 headphones" width="250" height="250">
+                    </div>
+                    <div class="product-card__info">
+                      <h3 class="product-card__title">Boat Rockerz 323</h3>
+                      <div class="rating">
+                        <span class="rating__stars" role="img" aria-label="Rated 5 out of 5">
+                          <img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17">
+                        </span>
+                        <span class="rating__count">75 Reviews</span>
+                      </div>
+                      <p class="product-card__price">$30</p>
+                    </div>
+                  </div>
+                  <button class="button button--block" type="button">Add to cart</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-watches" aria-labelledby="tab-watches" data-panel="watches" hidden>
+              <div class="product-grid">
+                <article class="product-card">
+                  <div class="product-card__box product-card__box--mint">
+                    <div class="product-card__media">
+                      <img class="product-card__img product-card__img--m" src="images/Fit Watch 120 smartwatch.png" alt="Fit Watch 120 smartwatch" width="241" height="241">
+                    </div>
+                    <div class="product-card__info">
+                      <h3 class="product-card__title">Fit Watch 120</h3>
+                      <div class="rating">
+                        <span class="rating__stars" role="img" aria-label="Rated 5 out of 5">
+                          <img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17">
+                        </span>
+                        <span class="rating__count">75 Reviews</span>
+                      </div>
+                      <p class="product-card__price">$60</p>
+                    </div>
+                  </div>
+                  <button class="button button--block" type="button">Add to cart</button>
+                </article>
+
+                <article class="product-card">
+                  <div class="product-card__box product-card__box--sky">
+                    <div class="product-card__media">
+                      <img class="product-card__img product-card__img--m" src="images/seller-watch-2.png" alt="Classic Watch 210" width="241" height="241">
+                    </div>
+                    <div class="product-card__info">
+                      <h3 class="product-card__title">Classic Watch 210</h3>
+                      <div class="rating">
+                        <span class="rating__stars" role="img" aria-label="Rated 5 out of 5">
+                          <img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17">
+                        </span>
+                        <span class="rating__count">75 Reviews</span>
+                      </div>
+                      <p class="product-card__price">$45</p>
+                    </div>
+                  </div>
+                  <button class="button button--block" type="button">Add to cart</button>
+                </article>
+
+                <article class="product-card">
+                  <div class="product-card__box product-card__box--lilac">
+                    <div class="product-card__media">
+                      <img class="product-card__img product-card__img--m" src="images/seller-watch-3.png" alt="Sport Watch 330" width="241" height="241">
+                    </div>
+                    <div class="product-card__info">
+                      <h3 class="product-card__title">Sport Watch 330</h3>
+                      <div class="rating">
+                        <span class="rating__stars" role="img" aria-label="Rated 5 out of 5">
+                          <img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17"><img src="images/icon-star.svg" alt="" width="17" height="17">
+                        </span>
+                        <span class="rating__count">75 Reviews</span>
+                      </div>
+                      <p class="product-card__price">$35</p>
+                    </div>
+                  </div>
+                  <button class="button button--block" type="button">Add to cart</button>
+                </article>
+              </div>
+            </div>
+
+            <img class="sellers__next" src="images/icon-arrow-right.svg" alt="" width="64" height="64">
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section faq" id="faq" data-js="accordion" aria-labelledby="faq-title">
+        <div class="container">
+          <h2 class="section-title" id="faq-title">FAQ</h2>
+
+          <div class="accordion">
+            <div class="accordion-item">
+              <h3 class="accordion-heading">
+                <button class="accordion-title" type="button" data-accordion-button id="faq-button-1" aria-expanded="false" aria-controls="faq-panel-1">
+                  <span>How long does delivery take?</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" data-accordion-content id="faq-panel-1" role="region" aria-labelledby="faq-button-1" hidden>
+                <p>Standard delivery takes 3–5 business days. Express delivery is available at checkout and arrives within 1–2 business days.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-heading">
+                <button class="accordion-title" type="button" data-accordion-button id="faq-button-2" aria-expanded="false" aria-controls="faq-panel-2">
+                  <span>Can I return a product?</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" data-accordion-content id="faq-panel-2" role="region" aria-labelledby="faq-button-2" hidden>
+                <p>Yes. You can return any unused product within 30 days of delivery and get a full refund.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-heading">
+                <button class="accordion-title" type="button" data-accordion-button id="faq-button-3" aria-expanded="false" aria-controls="faq-panel-3">
+                  <span>Do the products come with a warranty?</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" data-accordion-content id="faq-panel-3" role="region" aria-labelledby="faq-button-3" hidden>
+                <p>All Shopper electronics include a 12-month manufacturer warranty that covers defects in materials and workmanship.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-heading">
+                <button class="accordion-title" type="button" data-accordion-button id="faq-button-4" aria-expanded="false" aria-controls="faq-panel-4">
+                  <span>Which payment methods do you accept?</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" data-accordion-content id="faq-panel-4" role="region" aria-labelledby="faq-button-4" hidden>
+                <p>We accept Visa, Mastercard, PayPal and Apple Pay. All payments are processed through a secure connection.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-heading">
+                <button class="accordion-title" type="button" data-accordion-button id="faq-button-5" aria-expanded="false" aria-controls="faq-panel-5">
+                  <span>How can I track my order?</span>
+                  <span class="accordion-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" data-accordion-content id="faq-panel-5" role="region" aria-labelledby="faq-button-5" hidden>
+                <p>After your order ships, we send a tracking link to your email. You can also check the status in your account.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    
+    <footer class="footer" id="footer">
+      <div class="footer__inner container">
+        <div class="footer__cta">
+          <p class="footer__cta-text">Ready to get started?</p>
+          <a class="button button--small" href="#sellers">Get started</a>
+        </div>
+
+        <hr class="footer__divider">
+
+        <div class="footer__columns">
+          <form class="newsletter" data-js="form" data-success="Thank you! You are subscribed." action="#footer" novalidate>
+            <p class="newsletter__title">Subscribe to our<br>Website</p>
+            <div class="newsletter__field">
+              <label class="visually-hidden" for="newsletter-email">Email address</label>
+              <input class="newsletter__input" id="newsletter-email" type="email" name="email" placeholder="Email address" autocomplete="email">
+              <button class="newsletter__submit" type="submit" aria-label="Subscribe">
+                <img src="images/icon-arrow-submit.svg" alt="" width="24" height="24">
+              </button>
+            </div>
+            <p class="form-message" data-form-message aria-live="polite"></p>
+          </form>
+
+          <nav class="footer__column" aria-label="Services">
+            <h2 class="footer__heading">Services</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="#">Email Marketing</a></li>
+              <li><a class="footer__link" href="#">Campaigns</a></li>
+              <li><a class="footer__link" href="#">Branding</a></li>
+              <li><a class="footer__link" href="#">Offline</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__column" aria-label="About">
+            <h2 class="footer__heading">About</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="#">Our Story</a></li>
+              <li><a class="footer__link" href="#">Benefits</a></li>
+              <li><a class="footer__link" href="#">Team</a></li>
+              <li><a class="footer__link" href="#">Careers</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__column" aria-label="Help">
+            <h2 class="footer__heading">Help</h2>
+            <ul class="footer__list">
+              <li><a class="footer__link" href="#faq">FAQs</a></li>
+              <li><a class="footer__link" href="#">Contact Us</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <ul class="footer__legal">
+            <li><a class="footer__link" href="#">Terms &amp; Conditions</a></li>
+            <li><a class="footer__link" href="#">Privacy Policy</a></li>
+          </ul>
+          <ul class="footer__social">
+            <li><a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" height="22"></a></li>
+            <li><a href="#" aria-label="Twitter"><img src="images/icon-twitter.svg" alt="" height="22"></a></li>
+            <li><a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="" height="22"></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    
+    <dialog class="modal" data-js="modal" data-modal aria-labelledby="modal-title">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close window">&times;</button>
+      <h2 class="modal__title" id="modal-title">Login or Sign Up</h2>
+      <p class="modal__text">Log in to track your orders and save your favorite products.</p>
+
+      <form class="modal-form" data-js="form" data-success="Welcome back! This is a demo, no data was sent." novalidate>
+        <label class="field" for="login-email">
+          <span class="field__label">Email</span>
+          <input class="field__input" id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label class="field" for="login-password">
+          <span class="field__label">Password</span>
+          <input class="field__input" id="login-password" name="password" type="password" autocomplete="current-password" placeholder="At least 6 characters">
+        </label>
+        <button class="button button--block" type="submit">Log in</button>
+        <p class="form-message" data-form-message aria-live="polite"></p>
+      </form>
+    </dialog>
+  </body>
+</html>
